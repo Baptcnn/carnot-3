@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Carnot – Hôtel & Restaurant | Wimereux</title>
+  <meta name="description" content="Le Carnot, hôtel-restaurant Belle Époque au cœur de Wimereux sur la Côte d'Opale. Cuisine de saison, 28 chambres, vue mer exceptionnelle." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-le">Le</span>
+        <span class="nav__logo-carnot">Carnot</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#restaurant">Restaurant</a></li>
+        <li><a href="#hotel">Hôtel</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav__cta">Réserver</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <ul>
+        <li><a href="#restaurant">Restaurant</a></li>
+        <li><a href="#hotel">Hôtel</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="mobile-cta">Réserver</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ───────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero__parallax" id="heroParallax">
+      <div class="hero__overlay"></div>
+      <div class="hero__waves">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,60 C240,100 480,20 720,60 C960,100 1200,20 1440,60 L1440,120 L0,120 Z" fill="rgba(245,240,232,0.06)"/>
+          <path d="M0,80 C360,40 720,100 1080,60 C1260,40 1380,70 1440,80 L1440,120 L0,120 Z" fill="rgba(201,169,110,0.08)"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__pretitle reveal-up">Côte d'Opale · Wimereux</p>
+      <h1 class="hero__title">
+        <span class="hero__title-line reveal-up delay-1">L'Art de vivre</span>
+        <span class="hero__title-line reveal-up delay-2"><em>au bord de mer</em></span>
+      </h1>
+      <p class="hero__subtitle reveal-up delay-3">
+        Hôtel & Brasserie Belle Époque depuis 1890
+      </p>
+      <div class="hero__actions reveal-up delay-4">
+        <a href="#restaurant" class="btn btn--primary">Découvrir</a>
+        <a href="#contact" class="btn btn--outline">Réserver</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-dot"></div>
+    </div>
+    <div class="hero__badge">
+      <svg viewBox="0 0 100 100" class="hero__badge-ring">
+        <path id="badgeCircle" d="M50,10 A40,40 0 1,1 49.99,10" fill="none"/>
+        <text><textPath href="#badgeCircle">★ VILLA DES 2 CAPS ★ WIMEREUX ★ </textPath></text>
+      </svg>
+      <span class="hero__badge-center">★</span>
+    </div>
+  </section>
+
+  <!-- ─── STATS BAND ─────────────────────────────────────── -->
+  <section class="stats">
+    <div class="stats__inner">
+      <div class="stats__item reveal-up">
+        <span class="stats__number" data-count="28">0</span>
+        <span class="stats__label">Chambres</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item reveal-up delay-1">
+        <span class="stats__number" data-count="70">0</span>
+        <span class="stats__label">Couverts</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item reveal-up delay-2">
+        <span class="stats__number" data-count="1000">0</span>
+        <span class="stats__label">Avis clients</span>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item reveal-up delay-3">
+        <span class="stats__number" data-count="4">0</span>
+        <span class="stats__label">/ 5 sur TripAdvisor</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RESTAURANT ─────────────────────────────────────── -->
+  <section class="section restaurant" id="restaurant">
+    <div class="section__inner">
+      <div class="restaurant__visual reveal-left">
+        <div class="restaurant__img-wrap">
+          <div class="restaurant__img restaurant__img--main" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80')"></div>
+          <div class="restaurant__img restaurant__img--accent" style="background-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400&q=80')"></div>
+        </div>
+        <div class="restaurant__tag">
+          <span>Produits locaux</span>
+          <span class="restaurant__tag-dot">·</span>
+          <span>De saison</span>
+        </div>
+      </div>
+      <div class="restaurant__content reveal-right">
+        <p class="section__label">Notre Brasserie</p>
+        <h2 class="section__title">Une cuisine sincère,<br/><em>inspirée par la mer</em></h2>
+        <p class="section__text">
+          Dans notre brasserie chaleureuse, chaque assiette raconte l'histoire de la Côte d'Opale. Nos cuisiniers travaillent chaque matin avec les pêcheurs et maraîchers locaux pour vous offrir le meilleur de la saison — moules fraîches, Welsh rarebit maison, suggestions du marché à l'ardoise.
+        </p>
+        <div class="restaurant__hours">
+          <div class="hours__item">
+            <div class="hours__icon">☀</div>
+            <div>
+              <strong>Déjeuner</strong>
+              <span>12h00 – 14h00</span>
+            </div>
+          </div>
+          <div class="hours__item">
+            <div class="hours__icon">🌙</div>
+            <div>
+              <strong>Dîner</strong>
+              <span>19h00 – 21h30</span>
+            </div>
+          </div>
+          <div class="hours__item">
+            <div class="hours__icon">☕</div>
+            <div>
+              <strong>Petit-déjeuner</strong>
+              <span>7h00 – 10h00</span>
+            </div>
+          </div>
+        </div>
+        <a href="#menu" class="btn btn--primary">Voir le menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── HOTEL ──────────────────────────────────────────── -->
+  <section class="section hotel" id="hotel">
+    <div class="hotel__bg"></div>
+    <div class="section__inner hotel__inner">
+      <div class="hotel__content reveal-left">
+        <p class="section__label light">Notre Hôtel</p>
+        <h2 class="section__title light">Villa des 2 Caps,<br/><em>votre havre Belle Époque</em></h2>
+        <p class="section__text light">
+          Classée dans le premier station balnéaire Belle Époque du Nord, notre villa arbore ses façades ornées de faïences de Desvres. 28 chambres pensées pour votre confort, 2 salles de réunion et un espace co-working flambant neuf vous accueillent toute l'année.
+        </p>
+        <div class="hotel__features">
+          <div class="feature reveal-up delay-1">
+            <div class="feature__icon">🌊</div>
+            <span>Vue mer & jardin</span>
+          </div>
+          <div class="feature reveal-up delay-2">
+            <div class="feature__icon">🏛</div>
+            <span>Architecture Belle Époque</span>
+          </div>
+          <div class="feature reveal-up delay-3">
+            <div class="feature__icon">💼</div>
+            <span>Salles de réunion</span>
+          </div>
+          <div class="feature reveal-up delay-4">
+            <div class="feature__icon">💻</div>
+            <span>Co-working</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--gold">Réserver une chambre</a>
+      </div>
+      <div class="hotel__visual reveal-right">
+        <div class="hotel__rooms">
+          <div class="hotel__room hotel__room--large" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80')">
+            <div class="hotel__room-overlay">
+              <span>Chambre Confort</span>
+            </div>
+          </div>
+          <div class="hotel__room hotel__room--sm" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&q=80')">
+            <div class="hotel__room-overlay"><span>Vue mer</span></div>
+          </div>
+          <div class="hotel__room hotel__room--sm" style="background-image: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?w=400&q=80')">
+            <div class="hotel__room-overlay"><span>Suite</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MENU ───────────────────────────────────────────── -->
+  <section class="section menu-section" id="menu">
+    <div class="section__inner menu__inner">
+      <div class="menu__header">
+        <p class="section__label reveal-up">À la carte</p>
+        <h2 class="section__title reveal-up delay-1">Nos spécialités</h2>
+        <p class="section__text centered reveal-up delay-2">
+          Une ardoise qui change chaque jour, des classiques qui perdurent.
+        </p>
+      </div>
+      <div class="menu__tabs reveal-up delay-3">
+        <button class="menu__tab active" data-tab="starters">Entrées</button>
+        <button class="menu__tab" data-tab="mains">Plats</button>
+        <button class="menu__tab" data-tab="desserts">Desserts</button>
+      </div>
+      <div class="menu__panels">
+        <div class="menu__panel active" id="tab-starters">
+          <div class="menu__grid">
+            <div class="menu__item reveal-up">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Moules marinières</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">14 €</span>
+              </div>
+              <p class="menu__item-desc">Moules fraîches de la Côte d'Opale, échalotes, persil, vin blanc sec</p>
+            </div>
+            <div class="menu__item reveal-up delay-1">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Soupe de poisson</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">12 €</span>
+              </div>
+              <p class="menu__item-desc">Croutons maison, rouille safranée, gruyère râpé</p>
+            </div>
+            <div class="menu__item reveal-up delay-2">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Terrine du boucher</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">10 €</span>
+              </div>
+              <p class="menu__item-desc">Confiture d'oignons, cornichons artisanaux, pain de campagne grillé</p>
+            </div>
+            <div class="menu__item reveal-up delay-3">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Salade César revisitée</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">13 €</span>
+              </div>
+              <p class="menu__item-desc">Poulet rôti, parmesan, anchois, croûtons ail et fines herbes</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu__panel" id="tab-mains">
+          <div class="menu__grid">
+            <div class="menu__item reveal-up">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Welsh rarebit maison</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">18 €</span>
+              </div>
+              <p class="menu__item-desc">Notre spécialité : pain de mie, jambon, cheddar fondu à la bière blonde</p>
+            </div>
+            <div class="menu__item reveal-up delay-1">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Sole meunière</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">26 €</span>
+              </div>
+              <p class="menu__item-desc">Pêche du jour, beurre citronné, pommes vapeur, câpres</p>
+            </div>
+            <div class="menu__item reveal-up delay-2">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Entrecôte Angus</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">28 €</span>
+              </div>
+              <p class="menu__item-desc">300g, sauce béarnaise, frites maison, salade verte</p>
+            </div>
+            <div class="menu__item reveal-up delay-3">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Risotto du marché</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">19 €</span>
+              </div>
+              <p class="menu__item-desc">Légumes de saison, parmesan 24 mois, herbes fraîches</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu__panel" id="tab-desserts">
+          <div class="menu__grid">
+            <div class="menu__item reveal-up">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Tarte Tatin</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">9 €</span>
+              </div>
+              <p class="menu__item-desc">Pommes caramélisées, crème fraîche épaisse de Normandie</p>
+            </div>
+            <div class="menu__item reveal-up delay-1">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Crème brûlée vanille</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">8 €</span>
+              </div>
+              <p class="menu__item-desc">Vanille de Madagascar, caramel craquant, tuile dentelle</p>
+            </div>
+            <div class="menu__item reveal-up delay-2">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Fondant chocolat</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">10 €</span>
+              </div>
+              <p class="menu__item-desc">Cœur coulant, glace vanille maison, éclats de pralin</p>
+            </div>
+            <div class="menu__item reveal-up delay-3">
+              <div class="menu__item-header">
+                <span class="menu__item-name">Assiette de fromages</span>
+                <span class="menu__item-dots"></span>
+                <span class="menu__item-price">12 €</span>
+              </div>
+              <p class="menu__item-desc">Sélection de fromages régionaux, pain aux noix, confiture de figue</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu__note reveal-up">
+        ★ Suggestions du marché à l'ardoise chaque jour
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── GALERIE ─────────────────────────────────────────── -->
+  <section class="section galerie" id="galerie">
+    <div class="galerie__header">
+      <p class="section__label reveal-up">L'ambiance</p>
+      <h2 class="section__title reveal-up delay-1">Galerie</h2>
+    </div>
+    <div class="galerie__grid">
+      <div class="galerie__item galerie__item--tall reveal-up" style="background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80')">
+        <div class="galerie__item-overlay"><span>La brasserie</span></div>
+      </div>
+      <div class="galerie__item reveal-up delay-1" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80')">
+        <div class="galerie__item-overlay"><span>Cuisine de saison</span></div>
+      </div>
+      <div class="galerie__item reveal-up delay-2" style="background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80')">
+        <div class="galerie__item-overlay"><span>Nos chambres</span></div>
+      </div>
+      <div class="galerie__item galerie__item--wide reveal-up delay-3" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80')">
+        <div class="galerie__item-overlay"><span>Côte d'Opale</span></div>
+      </div>
+      <div class="galerie__item reveal-up delay-1" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80')">
+        <div class="galerie__item-overlay"><span>Service raffiné</span></div>
+      </div>
+      <div class="galerie__item reveal-up delay-2" style="background-image: url('https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80')">
+        <div class="galerie__item-overlay"><span>Espace détente</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ───────────────────────────────────── -->
+  <section class="section testimonials">
+    <div class="section__inner">
+      <p class="section__label reveal-up centered">Ils nous ont choisis</p>
+      <h2 class="section__title reveal-up delay-1 centered">Avis de nos clients</h2>
+      <div class="testimonials__track" id="testimonialTrack">
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Une adresse incontournable à Wimereux. Le Welsh rarebit est une institution, l'accueil chaleureux et la vue sur la mer incomparable."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">ML</div>
+            <div>
+              <strong>Marie-Laure</strong>
+              <span>TripAdvisor</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Hôtel superbe dans une villa Belle Époque authentique. Les chambres sont confortables et le petit-déjeuner copieux. On y reviendra !"</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">PD</div>
+            <div>
+              <strong>Pierre D.</strong>
+              <span>Booking</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★☆</div>
+          <p>"La cuisine est fraîche, locale et vraiment délicieuse. Le cadre Belle Époque ajoute un charme fou. Parfait pour un week-end en amoureux."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">SC</div>
+            <div>
+              <strong>Sophie C.</strong>
+              <span>Google</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Un séjour mémorable à deux pas de la mer. La salle de restaurant est magnifique et le chef fait des merveilles avec les produits du marché."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">JF</div>
+            <div>
+              <strong>Jean-François</strong>
+              <span>TripAdvisor</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial__card">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Service impeccable, produits frais exceptionnels. Le cadre Belle Époque est magique, surtout en soirée. Une vraie pépite sur la Côte d'Opale !"</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">AB</div>
+            <div>
+              <strong>Alice B.</strong>
+              <span>Google</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials__dots" id="testimonialDots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ────────────────────────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="contact__map-bg"></div>
+    <div class="section__inner contact__inner">
+      <div class="contact__info reveal-left">
+        <p class="section__label">Nous trouver</p>
+        <h2 class="section__title">Venez nous<br/><em>rendre visite</em></h2>
+        <div class="contact__details">
+          <div class="contact__detail">
+            <div class="contact__detail-icon">📍</div>
+            <div>
+              <strong>Adresse</strong>
+              <span>12, Rue Carnot<br/>62930 Wimereux, France</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">📞</div>
+            <div>
+              <strong>Téléphone</strong>
+              <a href="tel:+33321324104">+33 3 21 32 41 04</a>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">✉</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:contact@lecarnot.com">contact@lecarnot.com</a>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">🕐</div>
+            <div>
+              <strong>Ouvert</strong>
+              <span>7j/7 toute l'année</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact__socials">
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="TripAdvisor">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-2-9.5c0-.83-.67-1.5-1.5-1.5S7 9.67 7 10.5 7.67 12 8.5 12 10 11.33 10 10.5zm7 0c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5.67 1.5 1.5 1.5 1.5-.67 1.5-1.5zm-3.5 5c-2.33 0-4.31-1.46-5.11-3.5h10.22c-.8 2.04-2.78 3.5-5.11 3.5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="contact__form reveal-right">
+        <h3>Réservation & Contact</h3>
+        <form class="form" id="contactForm">
+          <div class="form__row">
+            <div class="form__group">
+              <label for="fname">Prénom</label>
+              <input type="text" id="fname" name="fname" placeholder="Jean" required />
+            </div>
+            <div class="form__group">
+              <label for="lname">Nom</label>
+              <input type="text" id="lname" name="lname" placeholder="Dupont" required />
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jean@exemple.fr" required />
+          </div>
+          <div class="form__group">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+33 6 00 00 00 00" />
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="type">Type de réservation</label>
+              <select id="type" name="type">
+                <option value="restaurant">Restaurant</option>
+                <option value="hotel">Hôtel</option>
+                <option value="both">Hôtel + Restaurant</option>
+                <option value="event">Événement</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="date">Date souhaitée</label>
+              <input type="date" id="date" name="date" />
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Votre demande, nombre de personnes..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Envoyer la demande</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span>Le</span> <strong>Carnot</strong>
+        </div>
+        <p>Villa des 2 Caps<br/>Wimereux · Côte d'Opale</p>
+        <p class="footer__tagline">"L'art de vivre au bord de mer"</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#restaurant">Restaurant</a></li>
+          <li><a href="#hotel">Hôtel</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">CGU</a></li>
+          <li><a href="#">Plan du site</a></li>
+          <li><a href="#">Accessibilité</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Horaires</h4>
+        <ul class="footer__hours">
+          <li><span>Déjeuner</span><span>12h–14h</span></li>
+          <li><span>Dîner</span><span>19h–21h30</span></li>
+          <li><span>Petit-déj.</span><span>7h–10h</span></li>
+          <li class="highlight"><span>Ouvert 7j/7</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 Le Carnot – Wimereux. Tous droits réservés.</p>
+      <p>12, Rue Carnot · 62930 Wimereux · <a href="tel:+33321324104">+33 3 21 32 41 04</a></p>
+    </div>
+  </footer>
+
+  <!-- ─── CURSOR ─────────────────────────────────────────── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor__follower" id="cursorFollower"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
